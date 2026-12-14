@@ -20,7 +20,7 @@
         <div class="finalpaper__card__right">
             <v-card-text>
                 <a href="https://elizawbr.github.io/sos-helper/">
-                    <v-img src="../../assets/img/cover/SOSHelper.png" alt="SOSHelper login page" class="finalpaper__card__img">
+                    <v-img src="../../../public/img/cover/SOSHelper.png" alt="SOSHelper login page" class="finalpaper__card__img">
                     </v-img>
                 </a>
             </v-card-text>

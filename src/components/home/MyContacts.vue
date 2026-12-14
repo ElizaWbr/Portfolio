@@ -10,20 +10,20 @@
             <v-divider></v-divider>
             <v-card-actions class="d-flex justify-center align-center">
                 <a href="mailto:elizawebernha@gmail.com" :title="$t('send-email')">
-                    <v-img src="../../assets/img/logos/Gmail_Logo.svg" alt="Logo do Gmail" class="mycontacts__logos">
+                    <v-img src="../../../public/img/logos/Gmail_Logo.svg" alt="Logo do Gmail" class="mycontacts__logos">
                     </v-img>
                 </a>
                 <a href="https://wa.me/+5551989232339" :title="$t('whatsapp')">
-                    <v-img src="../../assets/img/logos/Digital_Glyph_Green.svg" alt="Logo do WhatsApp"
+                    <v-img src="../../../public/img/logos/Digital_Glyph_Green.svg" alt="Logo do WhatsApp"
                         class="mycontacts__logos">
                     </v-img>
                 </a>
                 <a href='https://github.com/ElizaWbr' :title="$t('github')">
-                    <v-img src="../../assets/img/logos/github-mark.svg" alt="Logo do GitHub" class="mycontacts__logos">
+                    <v-img src="../../../public/img/logos/github-mark.svg" alt="Logo do GitHub" class="mycontacts__logos">
                     </v-img>
                 </a>
                 <a href='https://www.linkedin.com/in/elizaweber' :title="$t('linkedin')">
-                    <v-img src="../../assets/img/logos/LI-In-Bug.png" alt="Logo do LinkedIn" class="mycontacts__logos">
+                    <v-img src="../../../public/img/logos/LI-In-Bug.png" alt="Logo do LinkedIn" class="mycontacts__logos">
                     </v-img>
                 </a>
             </v-card-actions>
