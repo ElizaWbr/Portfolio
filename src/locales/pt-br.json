@@ -20,7 +20,7 @@
     //TAB-COMPONENTS
     "about-me": "Sobre Mim",
     "projects": "Projetos",
-    "final-page": "TCC",
+    "final-page": "Destaques",
     "contact": "Contatos",
     "user-account": "Conta do Usuário",
 
@@ -68,11 +68,16 @@
     "portfolio-project-technologies" : "Tecnologias utilizadas: Vue, Vue-Router, Vuelidate, Vuetify, Vue-i18n, Firebase, CSS, JavaScript e HTML.",
     "portfolio-project-description" : "Desenvolvimento: Para a construção do meu portfolio usei o Vue-i18n para conseguir possibilitar a sua exibição em duas línguas, o Vue-Router para criar as rotas do projeto, foi utilizado o Vuetify para estilizar os componentes das páginas e o Vuelidate para validar os formulários de criação de conta, alteração de email e exclusão de conta através dos recursos disponibilizados pelo Firebase que foram integrados ao projeto utilizando JavaScript. Algumas partes deste projeto ainda estão em desenvolvimento, pretende-se ainda implementar as validações de formulários em português e também adicionar o Vuex no trabalho para o controle do usuário e gerenciamento de tokens.",
 
-    // FINAL PAPER
+    // Highlights
+    "extensionist-title" : "Atividade extencionista da faculdade: Quest Board",
+    "extensionist-text-one" : "Durante a graduação em Engenharia de Software, desenvolvi um projeto acadêmico com o objetivo de criar uma solução tecnológica que atendesse às necessidades de uma comunidade. O sistema desenvolvido consiste em uma plataforma web para criação e gerenciamento de eventos, permitindo que os usuários cadastrem atividades e vinculem participantes a elas. A proposta é facilitar a organização e o gerenciamento de eventos sem fins lucrativos, tornando o processo mais prático e acessível.",
+    "extensionist-text-two" : "Usei a temática de RPG e missões para criar a identidade visual deste site usando apenas HTML, jQuery, PHP e CSS.",
+    "extensionist-link" : "Clique aqui para acessar o trabalho escrito.",
+
     "final-paper-title" : "Meu TCC de Informática: SOS Helper",
     "final-paper-text-one" : "No meu último ano no curso de informática do Instituto Federal Sul-Rio-Grandense, em 2023, foi realizado um trabalho de conclusão de curso. O trabalho se chama SOSHelper teve como objetivo principal proporcionar ao usuário auxílio e fácil acesso a entidades que possam ajudar em momentos difíceis como acidentes de carro ou domésticos, invasões, roubos, entre outras situações que necessitem de atenção imediata.",
     "final-paper-text-two" : "O sistema foi implementado utilizando o VueJS que é um framework progressivo para a construção de interfaces de usuário, baseado em HTML, CSS e JavaScript.",
-    "final-paper-link" : "Link para o trabalho escrito:",
+    "final-paper-link" : "Clique aqui para acessar o trabalho na biblioteca do IFSul.",
 
     // CONTACT
     "select-a-button" : "Para entrar em contato clique em algum dos botões abaixo",

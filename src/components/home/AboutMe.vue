@@ -10,16 +10,22 @@
             <br>
             <br>
             <div class="d-flex justify-center mt-4 mb-4">
+                <div class="aboutme__languages" style="background-color: #ffcb2b;">PHP</div>
                 <div class="aboutme__languages" style="background-color: #f89820;">Java</div>
                 <div class="aboutme__languages" style="background-color: #f7df1e;">JavaScript</div>
                 <div class="aboutme__languages" style="background-color: #00758f;">MySQL</div>
-                <div class="aboutme__languages" style="background-color: #f06529;">HTML5</div>
+                <div class="aboutme__languages" style="background-color: #f06529;">HTML</div>
                 <div class="aboutme__languages" style="background-color: #2965f1;">CSS</div>
-                <div class="aboutme__languages" style="background-color: #42b883;">Vuejs</div>
-                <div class="aboutme__languages" style="background-color: #61dbfb;">React</div>
-                <div class="aboutme__languages" style="background-color: #5a29e4;">Axios</div>
-                <div class="aboutme__languages" style="background-color: #f5820d;">Firebase Firestore</div>
-                <div class="aboutme__languages" style="background-color: #ffcb2b;">Firebase Authentication</div>
+
+                <div class="aboutme__languages" style="background-color: #42b883;">Python</div>
+                <div class="aboutme__languages" style="background-color: #61dbfb;">C#</div>
+                <div class="aboutme__languages" style="background-color: #5a29e4;">Unity</div>
+
+
+                <div class="aboutme__languages" style="background-color: #f5820d;">Vuejs</div>
+                <div class="aboutme__languages" style="background-color: #ffcb2b;">React</div>
+                <div class="aboutme__languages" style="background-color: #f89820;">Axios</div>
+                <div class="aboutme__languages" style="background-color: #f7df1e;">Firebase</div>
             </div>
             <br>
             <v-divider></v-divider>
