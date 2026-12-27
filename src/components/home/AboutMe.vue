@@ -1,5 +1,5 @@
 <template>
-    <v-card class="pa-2 ma-3">
+    <v-card class="default-padding default-margin">
         <v-card-title>{{ $t('aboutme-professionalinfo') }}:</v-card-title>
         <v-divider></v-divider>
         <v-card-text class="card__text-justify">
@@ -56,7 +56,7 @@
 
 
     </v-card>
-    <v-card class="pa-2 ma-3">
+    <v-card class="default-padding default-margin">
         <v-card-title>
             {{ $t('aboutme-personalinfo') }}:
         </v-card-title>

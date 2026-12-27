@@ -1,5 +1,5 @@
 <template>
-    <v-card class="pa-2 ma-3">
+    <v-card class="default-padding default-margin">
         <v-card-title class="page__title">
             {{ $t('contact') }}
         </v-card-title>

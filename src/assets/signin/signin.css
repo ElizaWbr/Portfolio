@@ -83,7 +83,7 @@
 .signin__topNavBar {
     border-bottom: 1px solid #0d0d0d !important;
     width: 100%;
-    height: 30px;
+    height: 35px;
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -95,11 +95,12 @@
 .signin__navBar {
     background-image: linear-gradient(to right, #640abd, #ff80b4);
     width: 100%;
-    height: 30px;
+    height: 40px;
     display: flex;
     justify-content: flex-end;
     align-items: center;
     justify-content: space-between;
+    gap: 1rem;
     padding-left: 12px;
     padding-right: 12px;
 }
@@ -107,6 +108,7 @@
 .signin__navBar__arrows {
     display: flex;
     align-items: center;
+    gap: .5rem;
 }
 
 .signin__navBar__search {
@@ -123,6 +125,12 @@
 .signin__navBar__icons {
     display: flex;
     align-items: center;
+    min-width: fit-content;
+    gap: 1rem;
+}
+
+.signin__navBar .simple-padding-only-top{
+    padding: .2rem 0 0;
 }
 
 .signin__icons {

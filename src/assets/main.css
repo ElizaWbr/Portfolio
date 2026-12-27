@@ -17,6 +17,15 @@
     display: none;
 }
 
+.v-card-subtitle {
+    padding: .25rem 1rem 0;
+    font-size: 1rem;
+}
+
+.v-card{
+    border-radius: 15px;
+}
+
 .page__title {
     text-transform: uppercase;
     font-family: 'Courier Prime Bold';
@@ -43,13 +52,13 @@
     width: 95%;
     margin: 30px;
     border: 1px solid black;
-    border-radius: 4px;
+    border-radius: 15px;
     background-color: #f2f2f2;
     position: fixed;
 }
 
 .app__background__window {
-    height: calc(100% - 60px);
+    height: calc(100% - 75px - .25rem);
     position: absolute;
     overflow-y: auto;
     width: 100%;
@@ -61,4 +70,28 @@
     justify-content: center;
     position: relative;
     white-space: normal !important;
+}
+
+.simple-padding-top{
+    padding-top: .1rem;
+}
+
+.simple-padding-only-top{
+    padding: .1rem 0 0;
+}
+
+.text-title{
+    font-size: 1rem;
+}
+
+.mdi:not(.mdi-circle-medium){
+    font-size: 1.5rem;
+}
+
+.default-padding{
+    padding: 1rem;
+}
+
+.default-margin{
+    margin: 1rem;
 }

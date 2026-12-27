@@ -5,7 +5,7 @@
         </div>
         <div class="tabcomponent__content__selected">
             <div class="tabcomponent__radius__topleft"></div>
-            <v-card-subtitle class="pa-0 d-flex align-center">{{ title }}</v-card-subtitle>
+            <v-card-subtitle class="d-flex align-center">{{ title }}</v-card-subtitle>
             <div class="tabcomponent__radius__topright"></div>
         </div>
         <div class="tabcomponent__radiusright__selected">
@@ -60,8 +60,8 @@ export default {
 /* Tab Selected */
 
 .tabcomponent__radiusleft__selected {
-    height: 30px;
-    width: 5px;
+    height: 35px;
+    width: 10px;
     background-color: transparent;
     z-index: 10;
 }
@@ -71,67 +71,67 @@ export default {
 }
 
 .tabcomponent__radiusleft__inside {
-    height: 30px;
-    width: 6px;
+    height: 35px;
+    width: 10px;
     background-color: #f2f2f2;
     border-bottom-right-radius: 6px;
     z-index: 10;
 }
 
 .tabcomponent__content__selected {
-    height: 30px;
+    height: 35px;
     width: 150px;
     background-color: transparent;
-    border-top-left-radius: 6px;
-    border-top-right-radius: 6px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
     z-index: 10;
     display: flex;
     justify-content: space-between;
 }
 
 .tabcomponent__radiusright__selected {
-    height: 30px;
-    width: 6px;
+    height: 35px;
+    width: 10px;
     background-color: transparent;
     z-index: 10;
 }
 
 .tabcomponent__radiusright__inside {
-    height: 30px;
-    width: 6px;
+    height: 35px;
+    width: 10px;
     background-color: #f2f2f2;
     border-bottom-left-radius: 6px;
     z-index: 10;
 }
 
 .tabcomponent__radius__topleft{
-    height: 5px;
-    width: 5px;
-    background-image: radial-gradient(circle at 100% 100%, transparent 5px, #f2f2f2 5px);
+    height: 10px;
+    width: 10px;
+    background-image: radial-gradient(circle at 100% 100%, transparent 10px, #f2f2f2 10px);
 
 }
 .tabcomponent__radius__topright{
-    height: 5px;
-    width: 5px;
-    background-image: radial-gradient(circle at 0% 100%, transparent 5px, #f2f2f2 5px);
+    height: 10px;
+    width: 10px;
+    background-image: radial-gradient(circle at 0% 100%, transparent 10px, #f2f2f2 10px);
 }
 /* Tab Unselected */
 
 .tabcomponent__radiusleft__unselected {
-    height: 30px;
-    width: 5px;
+    height: 35px;
+    width: 10px;
     background-color: #f2f2f2;
 }
 
 .tabcomponent__radiusleft__inside {
-    height: 30px;
-    width: 5px;
+    height: 35px;
+    width: 10px;
     background-color: #f2f2f2;
-    /* border-bottom-right-radius: 6px; */
+    /* border-bottom-right-radius: 10px; */
 }
 
 .tabcomponent__content__unselected {
-    height: 30px;
+    height: 35px;
     width: 150px;
     background-color: #f2f2f2;
     display: flex;
@@ -142,8 +142,8 @@ export default {
 }
 
 .tabcomponent__radiusright__unselected {
-    height: 30px;
-    width: 5px;
+    height: 35px;
+    width: 10px;
     background-color: #f2f2f2;
 }
 </style>

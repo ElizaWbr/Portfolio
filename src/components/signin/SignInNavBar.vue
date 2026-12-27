@@ -1,19 +1,21 @@
 <template>
     <div class="signin__navBar">
         <div class="signin__navBar__arrows">
-            <span class="mdi mdi-arrow-left pr-3 pl-2"></span>
-            <span class="mdi mdi-arrow-right pr-5"></span>
+            <span class="mdi mdi-arrow-left d-flex align-center"></span>
+            <span class="mdi mdi-arrow-right d-flex align-center"></span>
         </div>
-        <div class="signin__navBar__search">
-            <span class="mdi mdi-magnify pl-2 pr-2"></span>
-            <v-card-text class="pa-0">ELIZA WEBER</v-card-text>
+        <div class="navbar__bottom__search">
+            <span class="mdi mdi-magnify text-title pl-2 pr-2"></span>
+            <v-card-text class="text-title simple-padding-only-top">
+                ELIZA WEBER
+            </v-card-text>
         </div>
         <div class="signin__navBar__icons">
-            <router-link to="/login" class="mdi mdi-login-variant pl-3 signin__icons"
+            <router-link to="/login" class="mdi mdi-login-variant signin__icons"
                 :title="$t('already-registered')"></router-link>
-            <router-link to="/register" class="mdi mdi-account-plus-outline pl-3 signin__icons"
+            <router-link to="/register" class="mdi mdi-account-plus-outline signin__icons"
                 :title="$t('not-registered')"></router-link>
-            <router-link to="/resetpassword" class="mdi mdi-lock-question pl-3 signin__icons"
+            <router-link to="/resetpassword" class="mdi mdi-lock-question signin__icons"
                 :title="$t('forgot-password')"></router-link>
             <LocaleSwitcher />
         </div>

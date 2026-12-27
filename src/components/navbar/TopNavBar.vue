@@ -1,6 +1,5 @@
 <template>
     <div class="navbar__top">
-        <div class="navbar__top__spacer"></div>
         <div class="navbar__top__tabcomponent">
             <button @click="changetab(1)">
                 <TabComponent :title="$t('about-me')" :tabselected="selectone" />

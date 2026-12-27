@@ -1,20 +1,20 @@
 <template>
     <div class="navbar__bottom">
         <div class="navbar__bottom__arrows">
-            <span class="mdi mdi-arrow-left pr-3 pl-2"></span>
-            <span class="mdi mdi-arrow-right pr-5"></span>
+            <span class="mdi mdi-arrow-left d-flex align-center"></span>
+            <span class="mdi mdi-arrow-right d-flex align-center"></span>
         </div>
         <div class="navbar__bottom__search">
-            <span class="mdi mdi-magnify pl-2 pr-2"></span>
-            <v-card-text class="pa-0">
+            <span class="mdi mdi-magnify text-title pl-2 pr-2"></span>
+            <v-card-text class="text-title simple-padding-top">
                 ELIZA WEBER
             </v-card-text>
         </div>
         <div class="navbar__bottom__icons">
-            <button v-if="userLoggedIn" @click="Logout()" class="mdi mdi-logout-variant pl-3 signin__icons" :title="$t('logout')"></button>
-            <router-link v-if="!userLoggedIn" to="/login" class="mdi mdi-login-variant pl-3 signin__icons"
+            <button v-if="userLoggedIn" @click="Logout()" class="mdi mdi-logout-variant signin__icons" :title="$t('logout')"></button>
+            <router-link v-if="!userLoggedIn" to="/login" class="mdi mdi-login-variant signin__icons"
             :title="$t('already-registered')"></router-link>
-            <router-link v-if="!userLoggedIn" to="/register" class="mdi mdi-account-plus-outline pl-3 signin__icons"
+            <router-link v-if="!userLoggedIn" to="/register" class="mdi mdi-account-plus-outline signin__icons"
             :title="$t('not-registered')"></router-link>
             <LocaleSwitcher />
         </div>

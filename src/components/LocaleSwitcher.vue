@@ -35,6 +35,10 @@ export default {
     font-size: 1rem;
 }
 
+.locale-switcher .v-field{
+    padding: 0 !important;
+}
+
 /* Changes input's size */
 .locale-switcher .v-field__field {
     max-width: 0px;

@@ -1,5 +1,5 @@
 <template>
-    <v-card class="finalpaper__card pa-2 ma-3">
+    <v-card class="finalpaper__card default-padding default-margin">
         <div class="finalpaper__card__left">
             <v-card-title>
                 {{ $t('extensionist-title') }}
@@ -24,7 +24,7 @@
             </v-card-text>
         </div>
     </v-card>
-    <v-card class="finalpaper__card pa-2 ma-3">
+    <v-card class="finalpaper__card default-padding default-margin">
         <div class="finalpaper__card__left">
             <v-card-title>
                 {{ $t('final-paper-title') }}

@@ -1,5 +1,5 @@
 <template>
-    <v-card v-if="!userLoggedIn" class="pa-2 ma-3">
+    <v-card v-if="!userLoggedIn" class="default-padding default-margin">
         <v-card-title class="page__title">
             {{ $t('my-account') }}
         </v-card-title>
@@ -16,7 +16,7 @@
             </v-card-actions>
         </v-card>
     </v-card>
-    <v-card v-if="userLoggedIn" class="pa-2 ma-3">
+    <v-card v-if="userLoggedIn" class="default-padding default-margin">
         <v-card-title class="page__title">
             {{ $t('my-account') }}
         </v-card-title>
