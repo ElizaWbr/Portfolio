@@ -1,4 +1,7 @@
 # projeto
+DONT try to update, things work now but everything is going to fail if updated
+
+Somethings need to stay as they are, no need to spend time on this
 
 ## Project setup
 ```

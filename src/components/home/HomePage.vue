@@ -1,15 +1,16 @@
 <template>
     <div class="home__card__alone_container">
-        <v-card class="default-padding home__card__maxwidth">
-            Olá! Eu me chamo Eliza Weber e este é o meu portifólio de programação.
-            <br>
-            Aqui você vai encontrar meus projetos, meus estudos, minhas experiências e uma forma de conhecer quem eu sou.
-            <v-card-title>{{ $t('aboutme-professionalinfo') }}:</v-card-title>
-            <v-divider></v-divider>
-            ingles avançado
-            lista das linguages
-            home page
-        </v-card>
+        <div class="d-flex align-center flex-column home__card__maxwidth">
+            <h1>
+                Olá! 
+            </h1>
+            <h3>
+                Eu me chamo Eliza Weber e este é o meu portifólio de programação.
+            </h3>
+            <h3>
+                Aqui você vai encontrar meus projetos, meus estudos, minhas experiências e uma forma de conhecer quem eu sou.
+            </h3>
+        </div>
         <!-- Informations about school, graduation, work and game dev course -->
         <v-row class="homepage__informations__row">
             <v-col
@@ -62,52 +63,38 @@
             </v-col>
         </v-row>
         <!-- Informations about my projects -->
-        <!-- <v-infinite-carousel paused show-arrows :mask="120" :gap="15" class="home__card__maxwidth">
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-            <v-card v-for="project in projects" :key="project">
-                {{ project.title }}
-            </v-card>
-        </v-infinite-carousel> -->
-        <v-infinite-carousel class="homepage__projects__carousel"  paused show-arrows :mask="120" :gap="15">
-            <v-card>
-                1
-            </v-card>
-            <v-card>
-                2
-            </v-card>
-            <v-card>
-                3
-            </v-card>
-            <v-card>
-                4
-            </v-card>
-            <v-card>
-                5
-            </v-card>
-            <v-card>
-                6
-            </v-card>
-        </v-infinite-carousel>
+        <h1>
+            Projetos favoritos
+        </h1>
+        <h3>
+            Conheça os meus projetos favoritos
+        </h3>
+        <div class="d-flex gap">
+            <button @:click="changetabNew('/finalpaper')" class="d-flex align-center gap">
+                <span class="pt-01">Conheça os destaques</span>
+                <span class="mdi mdi-arrow-right d-flex align-center"></span>
+            </button>
+            <button @:click="changetabNew('/projects')" class="d-flex align-center gap">
+                <span class="pt-01">Conheça os outros projetos</span>
+                <span class="mdi mdi-arrow-right d-flex align-center"></span>
+            </button>
+        </div>
+        <div class="home__card__maxwidth">
+            <InfiniteCarousel :items="projects">
+                <template #default="{ item }">
+                    <v-card>
+                        <v-img cover height="40vh" width="40vh" :src="`img/cover/${item.image}`" :alt="`${item.title} home`">
+                        </v-img>
+                    </v-card>
+                </template>
+            </InfiniteCarousel>
+        </div>
 
         <v-card class="default-padding home__card__maxwidth">
             <v-card-title>{{ $t('aboutme-professionalinfo') }}:</v-card-title>
             <v-divider></v-divider>
             <v-card-text class="card__text-justify">
-                <div class="d-flex justify-center mt-4 mb-4">
+                <div class="d-flex justify-center flex-wrap gap mt-4 mb-4">
                     <div class="aboutme__languages" style="background-color: #ffcb2b;">PHP</div>
                     <div class="aboutme__languages" style="background-color: #f89820;">Java</div>
                     <div class="aboutme__languages" style="background-color: #f7df1e;">JavaScript</div>
@@ -174,11 +161,24 @@
 
 <script>
 
+import InfiniteCarousel from '@/components/InfiniteCarousel.vue'
+
 export default {
+    components: {
+        InfiniteCarousel
+    },
     data: () => ({
         age: 18,
         informations: [],
-        projects: []
+        projects: [
+            {title: "Quest Board", image: "QuestBoard.png"},
+            {title: "SOS Helper", image: "SOSHelper.png"},
+            {title: "Gok ta mutado", image: "goktamutado.png"},
+            {title: "Sapinho Pescador", image: "FishingFrogPY.png"},
+            {title: "AffList", image: "afflist.png"},
+            {title: "FilmArea", image: "filmarea.png"},
+            {title: "Cookie", image: "cookie.png"}
+        ],
     }),
     mounted() {
         const date = new Date();
@@ -241,33 +241,33 @@ export default {
         ];
 
         /* Informations about my projects */
-        this.projects = [
-            {
-                title: "final-page",
-                icon: "monitor-shimmer",
-                "total": 2,
-                "description": "",
-                "languages": {
-                    JavaScript: 2,
-                    Vue: 1, 
-                    PHP: 1,
-                }
-            },
-            {
-                title: "projects",
-                icon: "monitor-dashboard",
-                "description": "",
-                "total": 12,
-                "languages": {
-                    JavaScript: 6,
-                    React: 4,
-                    Vue: 1, 
-                    PHP: 1,
-                    Python: 1,
-                    Java: 1
-                }
-            }
-        ];
+        // this.projects = [
+        //     {
+        //         title: "final-page",
+        //         icon: "monitor-shimmer",
+        //         "total": 2,
+        //         "description": "",
+        //         "languages": {
+        //             JavaScript: 2,
+        //             Vue: 1, 
+        //             PHP: 1,
+        //         }
+        //     },
+        //     {
+        //         title: "projects",
+        //         icon: "monitor-dashboard",
+        //         "description": "",
+        //         "total": 12,
+        //         "languages": {
+        //             JavaScript: 6,
+        //             React: 4,
+        //             Vue: 1, 
+        //             PHP: 1,
+        //             Python: 1,
+        //             Java: 1
+        //         }
+        //     }
+        // ];
 
         /*
         quantidade: 20
