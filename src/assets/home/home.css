@@ -7,11 +7,44 @@
     text-align: justify;
 }
 
+.home__card__alone_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem;
+    gap: 1rem;
+}
+
+.home__card__alone {
+    width: 80%;
+    height: max-content;
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+}
+
+.home__card__maxwidth {
+    width: 80%;
+    margin: 0 !important;
+}
+
 .home__card__content {
-    max-width: 50%;
+    width: 80%;
     display: flex;
     flex-direction: column;
     margin-bottom: 16px;
+}
+
+@media (max-width: 1000px) {
+    .home__card__alone {
+        width: 100%;
+    }
+    .home__card__maxwidth {
+        width: 100%;
+    }
+    .homepage__informations__row{
+        width: calc(100% + 1rem) !important;
+    }
 }
 
 /* /GENERAL */
@@ -27,6 +60,69 @@
 }
 
 /* /ABOUT ME */
+
+/* HOME */
+.homepage__informations__cards {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    height: stretch;
+}
+
+.homepage__informations__cards__content{
+    display: flex;
+    flex-direction: column;
+    width: stretch;
+}
+
+.homepage__informations__cards .v-card-title,
+.homepage__informations__cards .v-card-subtitle{
+    white-space: normal;
+    overflow-wrap: break-word;
+    hyphens: none;
+    padding: 0;
+}
+
+.homepage__informations__cards .v-card-actions{
+    min-height: fit-content;
+}
+
+.homepage__informations__cards .v-card-actions button{
+    color: color-mix(in srgb, #640abd, #ff80b4);
+}
+
+.homepage__informations__cards i{
+    padding-right: 1rem;
+    background-image: linear-gradient(to right, #640abd, #ff80b4);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: black;
+}
+
+.homepage__informations__cards i.big{
+    font-size: 4rem;
+}
+
+.homepage__informations__row{
+    margin: -.5rem;
+    width: calc(80% + 1rem)
+}
+
+.homepage__informations__col{
+    padding: .5rem;
+}
+
+.homepage__projects__carousel{
+    width: 100%;
+}
+
+.homepage__projects__carousel .v-card {
+    width: 20vh;
+    height: 20vh;
+}
+
+/* /HOME */
 
 /* PROJECTS */
 .myprojects__row {

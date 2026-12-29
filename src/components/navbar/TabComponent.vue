@@ -5,7 +5,8 @@
         </div>
         <div class="tabcomponent__content__selected">
             <div class="tabcomponent__radius__topleft"></div>
-            <v-card-subtitle class="d-flex align-center">{{ title }}</v-card-subtitle>
+            <i :class="`mdi mdi-${icon} display-in-small`"></i>
+            <v-card-subtitle class="tabcomponent__title hide-in-small">{{ title }}</v-card-subtitle>
             <div class="tabcomponent__radius__topright"></div>
         </div>
         <div class="tabcomponent__radiusright__selected">
@@ -18,7 +19,8 @@
             <div class="tabcomponent__radiusleft__inside"></div>
         </div>
         <div class="tabcomponent__content__unselected">
-            <v-card-subtitle>{{ title }}</v-card-subtitle>
+            <i :class="`mdi mdi-${icon} display-in-small`"></i>
+            <v-card-subtitle class="hide-in-small">{{ title }}</v-card-subtitle>
         </div>
         <div class="tabcomponent__radiusright__unselected">
             <div class="tabcomponent__radiusright__inside"></div>
@@ -39,6 +41,10 @@ export default {
         title: {
             type: String,
             default: 'No Title'
+        },
+        icon: {
+            type: String,
+            default: 'alert-circle'
         }
     },
 
@@ -61,7 +67,7 @@ export default {
 
 .tabcomponent__radiusleft__selected {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: transparent;
     z-index: 10;
 }
@@ -72,7 +78,7 @@ export default {
 
 .tabcomponent__radiusleft__inside {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: #f2f2f2;
     border-bottom-right-radius: 6px;
     z-index: 10;
@@ -82,8 +88,6 @@ export default {
     height: 35px;
     width: 150px;
     background-color: transparent;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
     z-index: 10;
     display: flex;
     justify-content: space-between;
@@ -91,14 +95,14 @@ export default {
 
 .tabcomponent__radiusright__selected {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: transparent;
     z-index: 10;
 }
 
 .tabcomponent__radiusright__inside {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: #f2f2f2;
     border-bottom-left-radius: 6px;
     z-index: 10;
@@ -119,13 +123,13 @@ export default {
 
 .tabcomponent__radiusleft__unselected {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: #f2f2f2;
 }
 
 .tabcomponent__radiusleft__inside {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: #f2f2f2;
     /* border-bottom-right-radius: 10px; */
 }
@@ -143,7 +147,7 @@ export default {
 
 .tabcomponent__radiusright__unselected {
     height: 35px;
-    width: 10px;
+    width: 5px;
     background-color: #f2f2f2;
 }
 </style>

@@ -18,6 +18,11 @@
                         class="mycontacts__logos">
                     </v-img>
                 </a>
+                <a href="https://www.instagram.com/eliza.wbr/" :title="$t('instagram')">
+                    <v-img src="../../../public/img/logos/Instagram.png" alt="Logo do Instagram"
+                        class="mycontacts__logos">
+                    </v-img>
+                </a>
                 <a href='https://github.com/ElizaWbr' :title="$t('github')">
                     <v-img src="../../../public/img/logos/github-mark.svg" alt="Logo do GitHub" class="mycontacts__logos">
                     </v-img>

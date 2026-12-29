@@ -18,11 +18,68 @@
     "confirm-password": "Confirm Password",
 
     //TAB-COMPONENTS
+    "home-page": "Home",
+    "profissional-page": "Work",
+    "games-page": "Game Dev",
     "about-me": "About Me",
     "projects": "Projects",
     "final-page": "Highlights",
     "contact": "Contacts",
-    "user-account": "User Account",
+    "user-account": "Account",
+
+    /* HOME PAGE */
+    "homepage-helpers-see-projects": "See projects",
+    "homepage-helpers-see-more": "See more",
+
+    "homepage-current-work": "Current work",
+    "homepage-current-work-desc": "Web Developer",
+    "homepage-current-work-subdesc": "06/2023 - Current days",
+
+    "homepage-tech": "Information technology",
+    "homepage-tech-desc": "IFSul Sapucaia, RS - Brasil",
+    "homepage-tech-subdesc": "From 2019 to 2023",
+
+    "homepage-software": "Software Engineering",
+    "homepage-software-desc": "Uninter",
+    "homepage-software-subdesc": "Started in 2024",
+
+    "homepage-games": "Game Development",
+    "homepage-games-desc": "EBAC",
+    "homepage-games-subdesc": "Started in 2025",
+
+    // ABOUT ME NOW
+
+    "aboutmenow-greet": "Hi! I'm Eliza Weber.",
+    "aboutmenow-1": "I live in Portão, Rio Grande do Sul, Brazil, and I'm a web developer. I'm looking for opportunities in software development that will allow me to grow professionally, expand my knowledge, and create applications, software, and websites that can positively impact people's lives.",
+    "aboutmenow-2": "My relationship with programming goes far beyond writing code. What I enjoy most is the opportunity to turn ideas into something visual, experiment with layouts, colors, and shapes, and find creative solutions to problems. I believe my artistic side has a strong influence on the way I develop, especially when it comes to the visual experience of the applications I create.",
+    "aboutmenow-3": "I have a special interest in front-end development because I enjoy seeing what I'm building come to life, but I'm also comfortable working with back-end development.",
+    "aboutmenow-4": "Throughout my journey, I've worked with different programming languages and technologies. I'm quick to adapt to new development environments, and even when I need to look up syntax or documentation, I can quickly understand the logic behind the tools I'm using.",
+    "aboutmenow-5": "I've worked remotely for almost four years, an experience that has helped me develop independence, organization, and a strong sense of responsibility when managing my tasks. Even so, I strongly believe in knowledge sharing and collaboration: a good team can achieve results that would be difficult for one person to accomplish alone.",
+    "aboutmenow-6": "I'm currently pursuing a degree in Software Engineering and also studying game development with Unity and C#, exploring new possibilities within the world of programming.",
+
+    // ABOUT ME FUN
+
+    "aboutmefun-greet": "A little about me...",
+    "aboutmefun": "Now I'll take a step away from the professional side and share a few things about who I am!",
+
+    "aboutmefun-music-greet": "Music is always by my side",
+    "aboutmefun-music-1": "I'm always listening to music. It's part of my everyday life, and without it, I'd probably get stuck on half of my tasks.",
+    "aboutmefun-music-2": "I enjoy both songs with lyrics and instrumental music, depending on what I'm doing. When working or studying, my favorites are usually video game soundtracks and instrumental compositions. The music from Slime Rancher 2, for example, was among my most-played tracks this year (trust me, it's really good!).",
+    "aboutmefun-music-3": "When I feel like singing along, I usually go for songs in English, which is also a great way to practice the language. Some of my favorites include Melanie Martinez, Ricky Montgomery, and One Voice Children's Choirs.",
+    "aboutmefun-music-4": "I've also recently started exploring the world of musicals, and EPIC: The Musical and Hamilton are currently among my favorites.",
+
+    "aboutmefun-dance-greet": "Dance is part of who I am",
+    "aboutmefun-dance-1": "I've been practicing ballet and jazz for three years, and I can honestly say I've found my place in this art form. I can't imagine my life without dancing anymore. Maybe my pace will change over time, but it's definitely something I want to keep in my life.",
+    "aboutmefun-dance-2": "Our ballet school usually prepares a repertoire for its end-of-year performances, and I've had the opportunity to perform in productions such as Aurora, Cinderella, and La Fille Mal Gardée. I've also taken part in dance competitions, including a trip to Joinville in 2026.",
+    "aboutmefun-dance-3": "Dance might not seem to have much in common with programming, but it has taught me so much beyond the movements themselves. A few years ago, I was extremely shy and struggled to express myself. Today, I'm much more confident and empathetic when communicating, working in a team, and handling conflicts.",
+    "aboutmefun-dance-4": "Dance also helps develop memory, discipline, and coordination. It's a way of taking care of my health, too, especially since most of my daily routine involves sitting in front of a computer.",
+
+    "aboutmefun-code-greet": "And, of course, I love programming",
+    "aboutmefun-code-1": "Although art is present in so many aspects of my life, I've found another way to create through programming.",
+    "aboutmefun-code-2": "I'm fascinated by logic, especially by how its structure and precision can be used to build something beautiful, functional, and adaptable. I enjoy thinking about how every little detail follows a pattern while also contributing to something unique.",
+    "aboutmefun-code-3": "On weekends, I usually spend my free time studying game development and working on university projects. During my holidays, you'll find me here, coding my own portfolio and enjoying the extra time I have to dedicate to my studies.",
+    "aboutmefun-code-4": "I genuinely enjoy programming. I don't do it just because I have to or simply as a way to make a living, but because I love learning, experimenting, and creating.",
+    "aboutmefun-code-5": "I'm looking for a workplace where I can put that eagerness to learn into practice, contribute new ideas, and grow alongside the company, building something I can truly be proud of.",
 
     // ABOUT ME
     "aboutme-professionalinfo" : "Professional Info",
@@ -86,6 +143,7 @@
     "linkedin" : "Visit linkedin",
     "whatsapp" : "Send a Whatsapp message",
     "send-email" : "Send Email",
+    "instagram" : "Get to know me better on Instagram",
 
     // USER ACCOUNT
     "my-account": "My Account",

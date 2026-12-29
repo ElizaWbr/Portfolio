@@ -13,7 +13,7 @@
     font-style: normal;
 }
 
-::-webkit-scrollbar {
+*:not(.navbar__top__tabcomponent)::-webkit-scrollbar {
     display: none;
 }
 
@@ -47,14 +47,21 @@
 }
 
 .app__background {
-    height: 90%;
-    max-height: 90%;
-    width: 95%;
+    height: calc(100% - 60px);
+    width: calc(100% - 60px);
     margin: 30px;
     border: 1px solid black;
     border-radius: 15px;
     background-color: #f2f2f2;
     position: fixed;
+}
+
+@media (max-width: 600px) {
+    .app__background {
+        height: calc(100% - 20px);
+        width: calc(100% - 20px);
+        margin: 10px;
+    }
 }
 
 .app__background__window {
@@ -72,6 +79,8 @@
     white-space: normal !important;
 }
 
+/* 2026 commons */
+
 .simple-padding-top{
     padding-top: .1rem;
 }
@@ -84,8 +93,9 @@
     font-size: 1rem;
 }
 
-.mdi:not(.mdi-circle-medium){
+.mdi:not(.mdi-circle-medium):not(.big){
     font-size: 1.5rem;
+    height: 35px;
 }
 
 .default-padding{
@@ -94,4 +104,16 @@
 
 .default-margin{
     margin: 1rem;
+}
+
+.over-hide{
+    overflow: hidden;
+}
+
+.gap{
+    gap: 1rem;
+}
+
+.pt-01{
+    padding-top: 2px;
 }

@@ -18,11 +18,66 @@
     "confirm-password": "Confirmar a Senha",
 
     //TAB-COMPONENTS
+    "home-page": "Início",
+    "profissional-page": "Trabalho",
+    "games-page": "Jogos",
     "about-me": "Sobre Mim",
     "projects": "Projetos",
     "final-page": "Destaques",
     "contact": "Contatos",
-    "user-account": "Conta do Usuário",
+    "user-account": "Usuário",
+
+    /* HOME PAGE */
+    "homepage-helpers-see-projects": "Ver projetos",
+    "homepage-helpers-see-more": "Ver mais",
+
+    "homepage-current-work": "Trabalho atual",
+    "homepage-current-work-desc": "Desenvolvedor Web",
+    "homepage-current-work-subdesc": "06/2023 - Dias Atuais",
+
+    "homepage-tech": "Técnico em Informática",
+    "homepage-tech-desc": "IFSul Sapucaia",
+    "homepage-tech-subdesc": "De 2019 até 2023",
+
+    "homepage-software": "Engenharia de Software",
+    "homepage-software-desc": "Uninter",
+    "homepage-software-subdesc": "Início em 2024",
+
+    "homepage-games": "Curso de jogos",
+    "homepage-games-desc": "EBAC",
+    "homepage-games-subdesc": "Início em 2025",
+
+    // ABOUT ME NOW
+    "aboutmenow-greet" : "Olá! Eu sou a Eliza Weber.",
+    "aboutmenow-1" : "Moro em Portão, Rio Grande do Sul, Brasil, e sou desenvolvedora web. Busco oportunidades na área de programação que me permitam crescer profissionalmente, ampliar meus conhecimentos e desenvolver aplicações, softwares e sites capazes de impactar positivamente a vida das pessoas.",
+    "aboutmenow-2": "Minha relação com a programação vai muito além de escrever código. Gosto especialmente da possibilidade de transformar ideias em algo visual, experimentar layouts, cores e formas e encontrar soluções criativas para problemas. Acredito que meu lado artístico influencia bastante a maneira como desenvolvo, principalmente no cuidado com a experiência visual das aplicações.",
+    "aboutmenow-3": "Tenho uma afinidade especial com o front-end, pois gosto de acompanhar visualmente aquilo que estou construindo, mas também me sinto confortável trabalhando com back-end.",
+    "aboutmenow-4": "Ao longo da minha trajetória, tive contato com diferentes linguagens e tecnologias. Tenho facilidade para me adaptar a novos ambientes de desenvolvimento e, mesmo quando preciso consultar uma sintaxe ou documentação, consigo compreender rapidamente a lógica por trás das ferramentas.",
+    "aboutmenow-5": "Trabalhei remotamente por quase quatro anos, experiência que me ajudou a desenvolver autonomia, organização e responsabilidade na gestão das minhas tarefas. Ainda assim, acredito muito na troca de conhecimentos e na colaboração: uma boa equipe pode alcançar resultados que dificilmente seriam possíveis trabalhando sozinho.",
+    "aboutmenow-6": "Atualmente, curso Engenharia de Software e também estudo desenvolvimento de jogos com Unity e C#, explorando novas possibilidades dentro da programação.",
+
+    // ABOUT ME FUN
+    "aboutmefun-greet": "Um pouco sobre mim...",
+    "aboutmefun": "Agora vou deixar um pouco de lado o lado profissional e contar algumas coisas que fazem parte de quem eu sou!",
+
+    "aboutmefun-music-greet": "Música é companhia constante",
+    "aboutmefun-music-1": "Estou sempre escutando música. Ela faz parte do meu dia a dia e, sem ela, provavelmente ficaria travada em várias das minhas tarefas.",
+    "aboutmefun-music-2": "Gosto tanto de músicas com letras quanto de instrumentais, dependendo do que estou fazendo. Para trabalhar e estudar, minhas favoritas costumam ser trilhas sonoras de jogos e composições instrumentais. As músicas de Slime Rancher 2, por exemplo, estiveram entre as mais ouvidas do meu ano (pode confiar, são muito boas!).",
+    "aboutmefun-music-3": "Já quando quero cantar junto, geralmente escolho músicas em inglês, o que também acaba sendo uma ótima maneira de praticar o idioma. Entre meus artistas favoritos estão Melanie Martinez, Ricky Montgomery e One Voice Children's Choir.",
+    "aboutmefun-music-4": "Também comecei a explorar o mundo dos musicais recentemente, e EPIC: The Musical e Hamilton estão entre os meus favoritos.",
+
+    "aboutmefun-dance-greet": "A dança faz parte de mim",
+    "aboutmefun-dance-1": "Há três anos pratico balé e jazz, e posso dizer que me encontrei nessa arte. Não consigo mais me imaginar vivendo sem a dança. Talvez, com o tempo, o ritmo mude, mas é algo que quero continuar levando comigo.",
+    "aboutmefun-dance-2": "Nossa escola de balé costuma preparar um repertório para as apresentações de final de ano, e já tive a oportunidade de participar de espetáculos como Aurora, Cinderella e La Fille Mal Gardée. Também participei de competições, incluindo uma viagem a Joinville em 2026.",
+    "aboutmefun-dance-3": "Pode parecer que a dança não tem muita relação com a programação, mas ela me ensinou muito além dos movimentos. Há alguns anos eu era extremamente tímida e tinha dificuldade para me expressar. Hoje consigo conversar, trabalhar em grupo e lidar com conflitos de maneira muito mais confiante e empática.",
+    "aboutmefun-dance-4": "Além disso, a dança desenvolve memória, disciplina e coordenação, e também é uma forma de cuidar da saúde em uma rotina que, na maior parte do tempo, me mantém sentada em frente ao computador.",
+
+    "aboutmefun-code-greet": "E, claro, eu gosto de programar",
+    "aboutmefun-code-1": "Por mais que a arte esteja presente em tantas coisas ao meu redor, encontrei na programação uma outra maneira de criar.",
+    "aboutmefun-code-2": "A lógica me fascina, principalmente pela possibilidade de utilizar toda a sua estrutura e precisão para construir algo bonito, funcional e adaptável. Gosto de pensar em como cada pequeno detalhe segue um padrão e, ao mesmo tempo, contribui para criar algo único.",
+    "aboutmefun-code-3": "Nos finais de semana, costumo aproveitar o tempo livre para estudar programação de jogos e desenvolver projetos da faculdade. Nas férias, estou aqui, programando meu próprio portfólio e feliz por ter mais tempo para me dedicar aos estudos.",
+    "aboutmefun-code-4": "Eu realmente gosto de programar. Não faço isso apenas por obrigação ou como uma forma de ganhar dinheiro, mas porque gosto de aprender, experimentar e criar.",
+    "aboutmefun-code-5": "Quero encontrar um ambiente de trabalho onde possa aproveitar essa vontade de aprender, contribuir com novas ideias e crescer junto com a empresa, construindo algo de que eu possa me orgulhar.",
 
     // ABOUT ME
     "aboutme-professionalinfo" : "Informações Profissionais",
@@ -85,6 +140,7 @@
     "linkedin" : "Acessar LinkedIn",
     "whatsapp" : "Enviar mensagem no Whatsapp",
     "send-email" : "Enviar Email",
+    "instagram" : "Me conheça melhor no Instagram",
 
     // USER ACCOUNT
     "my-account": "Minha Conta",

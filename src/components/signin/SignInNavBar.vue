@@ -6,7 +6,7 @@
         </div>
         <div class="navbar__bottom__search">
             <span class="mdi mdi-magnify text-title pl-2 pr-2"></span>
-            <v-card-text class="text-title simple-padding-only-top">
+            <v-card-text class="text-title simple-padding-only-top over-hide">
                 ELIZA WEBER
             </v-card-text>
         </div>

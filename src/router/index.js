@@ -6,11 +6,11 @@ import HomePage from '../views/HomePage.vue'
 const routes = [
     {
         path: '/:pathMatch(.*)*',
-        redirect: '/aboutme'
+        redirect: '/home'
     },
     {
         path: '/',
-        redirect: '/aboutme'
+        redirect: '/home'
     },
 
     // INÍCIO
@@ -33,8 +33,13 @@ const routes = [
 
     // HOME
     {
-        path: '/aboutme',
-        name: 'aboutme',
+        path: '/home',
+        name: 'home',
+        component: HomePage,
+    },
+    {
+        path: '/profissional',
+        name: 'profissional',
         component: HomePage,
     },
     {
@@ -48,6 +53,16 @@ const routes = [
         component: HomePage,
     },
     {
+        path: '/games',
+        name: 'games',
+        component: HomePage,
+    },
+    {
+        path: '/aboutme',
+        name: 'aboutme',
+        component: HomePage,
+    },
+    {
         path: '/mycontacts',
         name: 'mycontacts',
         component: HomePage,
@@ -57,8 +72,6 @@ const routes = [
         name: 'useraccount',
         component: HomePage,
     },
-
-
 ]
 
 
