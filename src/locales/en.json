@@ -53,7 +53,7 @@
 
     /* PROJETOS */
     "projects-favorites-title": "Favorite Projects",
-    "projects-favorites-desc": "Explore my favorite projects",
+    "projects-favorites-desc": "Explore some of the projects that have been part of my journey and that I enjoyed developing the most.",
     "projects-favorites-know-highlights": "Discover the highlights",
     "projects-favorites-know-projects": "Explore other projects",
 
@@ -62,6 +62,9 @@
 
     "projects-soshelper-name": "SOS Helper",
     "projects-soshelper-desc": "An emergency assistance app.",
+
+    "projects-pwingpwong-name": "Pwing Pwong",
+    "projects-pwingpwong-desc": "A more advanced ping-pong game.",
 
     "projects-gokismuted-name": "Gok is muted",
     "projects-gokismuted-desc": "A fun solution to an imaginary problem.",
@@ -90,6 +93,44 @@
     "profissional-job-details-2": "This project involves evolving an existing rental system into a platform capable of supporting different business models, including product rentals, simple product sales, and operations that combine both formats.",
     "profissional-job-details-3": "Throughout the development process, I have been responsible for implementing product registration and management workflows, inventory control, product variations, dimensions, orders, and reports. I also developed a custom administrative interface, independent of wp-admin, designed to make the platform more intuitive and accessible to users with limited technical knowledge.",
     "profissional-job-details-4": "This experience has allowed me to strengthen my autonomy, problem-solving skills, and project organization, while deepening my knowledge of PHP, WordPress, WooCommerce, JavaScript, and interface development. I have also developed a broader understanding of business rules, system architecture, and user experience.",
+
+    /* Games */
+
+    "gamespage-title": "Career Path: Game Designer and Unity Developer",
+    "gamespage-desc": "In 2025, I started a course at EBAC focused on game development with Unity, divided into three stages: Game Design, Game Development, and 3D Modeling. Since then, I have been expanding my knowledge and discovering new perspectives on software development.",
+
+    "gamespage-gamedesign": "Game Design",
+    "gamespage-gamedesign-desc": "The Game Design stage taught me the importance of planning, organization, and clearly defining a project before even starting its development.",
+    "gamespage-gamedesign-finalproject": "As the final project for this stage, I created a complete GDD (Game Design Document) for an original game that could be developed during the following stages of the course. The project was named Scarborn and tells the story of a young witch who runs away from home and embarks on an adventure to discover the origin of her Arcane Mark, a mysterious mark that causes her spells to go out of control.",
+    "gamespage-gamedesign-finalproject-2": "Creating the document involved building the game's universe, defining its narrative, characters, mechanics, progression systems, and other elements that would guide its development.",
+    "gamespage-gamedesign-finalproject-link": "Click here to read the full document.",
+
+    "gamespage-gamedev": "Unity Developer",
+    "gamespage-gamedev-desc": "The Game Development stage has introduced me to C# and the Unity Engine while broadening my understanding of development best practices. I have been learning about team workflow organization, creating tools that simplify other developers configurations and workflows, and techniques for optimizing game performance without compromising functionality.",
+    "gamespage-gamedev-examples": "Here are some of the projects I created during this stage:",
+
+    "gamespage-gamedev-pwingpwong-title-1": "Pwing Pwong has 3 game modes:",
+    "gamespage-gamedev-pwingpwong-topic-1-1": "Single Player: Player X Bot - A player faces an automated opponent, trying to be more precise than something programmed to do just that. Maybe speed is the key?",
+    "gamespage-gamedev-pwingpwong-topic-1-2": "Two Players: Player X Player - One player faces another. May the best player win.",
+    "gamespage-gamedev-pwingpwong-topic-1-3": "Co-op - Here, both players join forces and try to achieve the highest score possible.",
+
+    "gamespage-gamedev-pwingpwong-title-2": "Difficulty:",
+    "gamespage-gamedev-pwingpwong-desc-2": "A ping-pong game where the ball simply goes back and forth would be boring. That's why it gets faster and faster. The beginning is easy.",
+
+    "gamespage-gamedev-pwingpwong-title-3": "Winning Condition:",
+    "gamespage-gamedev-pwingpwong-desc-3": "To beat the automated opponent or another player, a player must score at least 5 points and have a lead of at least 3 points over their opponent.",
+
+    "gamespage-gamedev-pwingpwong-title-4": "There are 2 leaderboards in the game:",
+    "gamespage-gamedev-pwingpwong-topic-4-1": "Top 5 Players: Each player's highest score is saved under their chosen name, gradually building a leaderboard of the top 5 players;",
+    "gamespage-gamedev-pwingpwong-topic-4-2": "Top 5 Co-op Teams: The 5 best duos are displayed with GREAT honor alongside their insanely high scores, making anyone who chose to compete against a friend a little jealous;",
+
+    "gamespage-gamedev-pwingpwong-title-5": "Customization:",
+    "gamespage-gamedev-pwingpwong-desc-5": "Each player can choose a name to represent themselves on the leaderboards and a color to make the matches more colorful.",
+
+    "gamespage-gamedev-spellsrange-title-1": "SpellsRange: Shooting Range for Wizards",
+    "gamespage-gamedev-spellsrange-desc-1": "The project consists of a magical training environment where the character uses different spells to hit targets. Think of a shooting range, but with magic.",
+
+    "gamespage-gamedev-spellsrange-desc-2": "One of the biggest challenges during development was organizing the elements and calculations needed to ensure that the spells behaved as expected, both in the code logic and in their visual representation within a 3D environment. This experience allowed me to work with positioning, calculations, and integration between game elements and three-dimensional perspective.",
 
     // ABOUT ME NOW
 

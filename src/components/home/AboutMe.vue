@@ -1,7 +1,7 @@
 <template>
     <div class="home__card__alone_container">
         <v-card class="default-padding default-margin home__card__alone ">
-            <v-card-title>{{ $t('aboutmenow-greet') }}</v-card-title>
+            <v-card-title class="color-purple-pink-degrade">{{ $t('aboutmenow-greet') }}</v-card-title>
             <v-divider></v-divider>
             <v-card-text class="card__text-justify">
                 {{ $t('aboutmenow-1') }}
@@ -24,7 +24,7 @@
         </v-card>
 
         <v-card class="default-padding default-margin home__card__alone">
-            <v-card-title>{{ $t('aboutmefun-greet') }}</v-card-title>
+            <v-card-title class="color-purple-pink-degrade">{{ $t('aboutmefun-greet') }}</v-card-title>
             <v-divider></v-divider>
             <v-card-text class="card__text-justify">
                 {{ $t('aboutmefun') }}

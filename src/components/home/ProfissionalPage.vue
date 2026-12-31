@@ -9,7 +9,6 @@
                 <v-card class="profissional__card__columns__image">
                     <v-icon icon="mdi-account-tie" class="big color-purple-pink-degrade"></v-icon>
                 </v-card>
-                <!-- <v-divider inset vertical></v-divider> -->
                 <div class="profissional__card__columns__data">
                     <v-card-subtitle class="pl-0">{{ $t("profissional-job-company")}}</v-card-subtitle>
                     <v-card-subtitle class="pl-0">{{ $t("profissional-job-location")}}</v-card-subtitle>
@@ -37,7 +36,7 @@
             <v-card-title>
                 {{ $t("profissional-job-details")}}
             </v-card-title>
-            <v-divider class="mt-1 mb-3"></v-divider>
+            <v-divider class="mt-1"></v-divider>
             <v-card-text class="pb-0">{{ $t("profissional-job-details-1")}}</v-card-text>
             <v-card-text class="pb-0">{{ $t("profissional-job-details-2")}}</v-card-text>
             <v-card-text class="pb-0">{{ $t("profissional-job-details-3")}}</v-card-text>

@@ -2,7 +2,7 @@
     <div class="home__card__alone_container">
         <v-card class="finalpaper__card default-padding home__card__maxwidth">
             <div class="finalpaper__card__left">
-                <v-card-title>
+                <v-card-title class="break-spaces color-purple-pink-degrade">
                     {{ $t('extensionist-title') }}
                 </v-card-title>
                 <v-card-text class="card__text-justify">
@@ -27,7 +27,7 @@
         </v-card>
         <v-card class="finalpaper__card default-padding home__card__maxwidth">
             <div class="finalpaper__card__left">
-                <v-card-title>
+                <v-card-title class="break-spaces color-purple-pink-degrade">
                     {{ $t('final-paper-title') }}
                 </v-card-title>
                 <v-card-text class="card__text-justify">

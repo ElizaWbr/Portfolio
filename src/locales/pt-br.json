@@ -53,7 +53,7 @@
 
     /* PROJETOS */
     "projects-favorites-title": "Projetos favoritos",
-    "projects-favorites-desc": "Conheça os meus projetos favoritos",
+    "projects-favorites-desc": "Conheça alguns dos projetos que fizeram parte da minha trajetória e que mais gostei de desenvolver.",
     "projects-favorites-know-highlights": "Conheça os destaques",
     "projects-favorites-know-projects": "Conheça outros projetos",
 
@@ -62,6 +62,9 @@
 
     "projects-soshelper-name": "SOS Helper",
     "projects-soshelper-desc": "Aplicativo de auxílio em emergências.",
+
+    "projects-pwingpwong-name": "Pwing Pwong",
+    "projects-pwingpwong-desc": "Um ping pong mais elaborado.",
 
     "projects-gokismuted-name": "Gok ta mutado",
     "projects-gokismuted-desc": "Uma solução divertida para um problema inventado.",
@@ -89,6 +92,44 @@
     "profissional-job-details-2": "Este projeto consiste na evolução de um sistema de aluguel para uma estrutura capaz de atender diferentes modelos de comércio, incluindo aluguel de produtos, venda de produtos simples e operações que combinam os dois formatos.",
     "profissional-job-details-3": "Durante o desenvolvimento, fui responsável pela implementação dos fluxos de cadastro e gerenciamento de produtos, controle de estoque, variações, dimensões, pedidos e relatórios. Também desenvolvi uma interface administrativa própria, independente do wp-admin, que busca tornar a plataforma mais intuitiva e acessível para usuários sem familiaridade com tecnologia.",
     "profissional-job-details-4": "Essa experiência me permitiu e me permite aprimorar minha autonomia, capacidade de resolução de problemas e organização de projetos, além de aprofundar meus conhecimentos em PHP, WordPress, WooCommerce, JavaScript e desenvolvimento de interfaces. Também desenvolvi uma compreensão mais ampla sobre regras de negócio, estruturação de sistemas e experiência do usuário.",
+
+    /* Games */
+
+    "gamespage-title": "Profissão: Game Designer e Desenvolvedor Unity",
+    "gamespage-desc": "Em 2025, iniciei um curso na EBAC focado em desenvolvimento de jogos com Unity, dividido em três etapas: Game Design, Desenvolvimento de Jogos e Modelagem 3D. Desde então, tenho ampliado meus conhecimentos e descoberto novas perspectivas sobre o desenvolvimento de software.",
+
+    "gamespage-gamedesign": "Game Design",
+    "gamespage-gamedesign-desc": "A etapa de Game Design me ensinou a importância do planejamento, da organização e da clareza na definição de um projeto antes mesmo de começar a desenvolvê-lo.",
+    "gamespage-gamedesign-finalproject": "Como projeto final dessa etapa, desenvolvi um GDD (Game Design Document) completo para um jogo autoral que poderia ser desenvolvido nas etapas seguintes do curso. O projeto recebeu o nome de Scarborn e conta a história de uma jovem feiticeira que foge de casa e embarca em uma aventura para descobrir a origem de sua Marca Arcana, uma marca misteriosa que faz com que suas magias saiam de controle.",
+    "gamespage-gamedesign-finalproject-2": "O desenvolvimento do documento envolveu a construção do universo do jogo, definição da narrativa, personagens, mecânicas, sistemas de progressão e demais elementos que orientariam seu desenvolvimento.",
+    "gamespage-gamedesign-finalproject-link": "Clique aqui para ler o documento completo.",
+
+    "gamespage-gamedev": "Desenvolvedor Unity",
+    "gamespage-gamedev-desc": "Já a etapa de Desenvolvimento de Jogos tem me proporcionado contato com C# e com a Unity Engine, além de ampliar minha visão sobre boas práticas de desenvolvimento. Tenho aprendido sobre organização do trabalho em equipe, criação de ferramentas que facilitam as configurações e os fluxos de trabalho de outros desenvolvedores, além de técnicas para otimizar o desempenho dos jogos sem comprometer suas funcionalidades.",
+    "gamespage-gamedev-examples": "Veja a seguir alguns dos projetos criados durante esta etapa:",
+
+    "gamespage-gamedev-pwingpwong-title-1": "Pwing Pwong possui 3 modos de jogo:",
+    "gamespage-gamedev-pwingpwong-topic-1-1": "Um jogador: Player X Bot - Um jogador joga contra um inimigo automático, tentando ter mais precisão do que algo programado para isso, talvez a chave seja a valocidade?",
+    "gamespage-gamedev-pwingpwong-topic-1-2": "Dois jogadores: Player X Player - Um jogador enfrenta o outro. O melhor vence.",
+    "gamespage-gamedev-pwingpwong-topic-1-3": "Cooperativo - Aqui os dois dão as mãos e tentam alcançar a maior pontuação possível.",
+
+    "gamespage-gamedev-pwingpwong-title-2": "Dificuldade:",
+    "gamespage-gamedev-pwingpwong-desc-2": "Um jogo de pingue-pongue em que a bolinha apenas vai de um lado para o outro é chato. Por isso, ela fica cada vez mais rápida. O início é fácil.",
+
+    "gamespage-gamedev-pwingpwong-title-3": "Condição de vitória:",
+    "gamespage-gamedev-pwingpwong-desc-3": "Para que um jogador ganhe do inimigo automático ou de outro jogador ele precisa fazer no mínimo 5 pontos e ter pelo menos 3 pontos de vantagem sobre o adversário.",
+
+    "gamespage-gamedev-pwingpwong-title-4": "Existem 2 rankings no jogo:",
+    "gamespage-gamedev-pwingpwong-topic-4-1": "Top 5 jogadores: a pontuação mais alta de um jogador fica salva com o nome que ele escolheu e aos poucos monta um ranking dos top 5 melhores;",
+    "gamespage-gamedev-pwingpwong-topic-4-2": "Top 5 cooperativo: as 5 melhores duplas são exibidas com MUITA honra ao lado de suas super hiper mega altas pontuações, é de dar inveja em quem só quis competir contra o amiguinho;",
+
+    "gamespage-gamedev-pwingpwong-title-5": "Customização:",
+    "gamespage-gamedev-pwingpwong-desc-5": "Cada jogador pode escolher um nome para ser melhor representado nos rankings e uma cor para deixar as partidas mais coloridas.",
+
+    "gamespage-gamedev-spellsrange-title-1": "SpeelsRange: Stand de tiros para feiticeiros",
+    "gamespage-gamedev-spellsrange-desc-1": "O projeto consiste em um ambiente de treinamento mágico, no qual a personagem utiliza diferentes magias para acertar alvos, funcionando como um estande de tiro, mas com feitiços.",
+
+    "gamespage-gamedev-spellsrange-desc-2": "Um dos maiores desafios durante o desenvolvimento foi organizar os elementos e os cálculos necessários para que o funcionamento das magias correspondesse ao comportamento esperado tanto na lógica do código quanto na representação visual em um ambiente 3D. Essa experiência me permitiu trabalhar com posicionamento, cálculos e integração entre os elementos do jogo e a perspectiva tridimensional.",
 
     // ABOUT ME NOW
     "aboutmenow-greet" : "Olá! Eu sou a Eliza Weber.",

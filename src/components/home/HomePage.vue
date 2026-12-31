@@ -62,7 +62,7 @@
         <!-- Informations about my projects -->
         <div class="home__card__fullbackground closer-to-bottom">
             <h1 class="color-purple-pink-degrade">{{ $t("projects-favorites-title") }}</h1>
-            <h3>{{ $t("projects-favorites-desc") }}</h3>   
+            <v-card-title class="break-spaces text-center">{{ $t("projects-favorites-desc") }}</v-card-title>   
             
             <div class="home__card__maxwidth">
                 <InfiniteCarousel :items="projects">
@@ -99,14 +99,14 @@
                     </template>
                 </InfiniteCarousel>
             </div>
-            <div class="d-flex half-gap">
+            <!-- <div class="d-flex half-gap">
                 <v-btn @:click="changetabNew('/finalpaper')" prepend-icon="mdi-creation" append-icon="mdi-creation" rounded='true' class="color-purple-pink-degrade">
                     <span class="pt-01">{{ $t("projects-favorites-know-highlights") }}</span>
                 </v-btn>
                 <v-btn @:click="changetabNew('/myprojects')" rounded='true' variant='text'>
                     <span class="pt-01">{{ $t("projects-favorites-know-projects") }}</span>
                 </v-btn>
-            </div>
+            </div> -->
         </div>
     </div>
 </template>
@@ -129,6 +129,8 @@ export default {
         react: {color: "cyan", icon: "mdi-react"},
         vue: {color: "green", icon: "mdi-vuejs"},
         python: {color: "blue-darken-4", icon: "mdi-language-python"},
+        unity: {color: "black", icon: "mdi-unity"},
+        csharp: {color: "purple-darken-3", icon: "mdi-language-csharp"},
         projects: []
     }),
     mounted() {
@@ -186,6 +188,11 @@ export default {
                 title: "projects-soshelper-name", desc: "projects-soshelper-desc", 
                 image: "SOSHelper.png", url: "https://elizawbr.github.io/sos-helper/", 
                 langs: {Vue: this.vue}
+            },
+            {
+                title: "projects-pwingpwong-name", desc: "projects-pwingpwong-desc", 
+                image: "games/ebac/Pwing Pwong.png", url: "https://github.com/ElizaWbr/PwingPwong", 
+                langs: {Unity: this.unity, C: this.csharp}
             },
             {
                 title: "projects-gokismuted-name", desc: "projects-gokismuted-desc", 

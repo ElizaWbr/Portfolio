@@ -108,7 +108,7 @@
     width: calc(100% - 130px);
 }
 
-.profissional__card__columns__data .v-card-subtitle{
+.v-card-subtitle{
     white-space: break-spaces;
 }
 
@@ -204,8 +204,12 @@
 /* /HOME */
 
 /* PROJECTS */
-.myprojects__row {
+
+.myprojects__row:not(.gameprojects__row) {
     margin: .5rem;
+}
+.gameprojects__row{
+    margin: -.5rem;
 }
 .myprojects__col {
     padding: 0;

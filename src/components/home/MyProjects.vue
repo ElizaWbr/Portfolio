@@ -13,6 +13,7 @@
                         <v-img cover height="20vh" :src="`img/cover/${project.img}`" :alt="`${project.title} home`">
                         </v-img>
                     </a>
+                    <v-btn :href="`${project.url}`" target="_blank" class="project-card-float-button" icon="mdi-open-in-new"></v-btn>
                 </v-card>
                 <v-card-text class="card__text-justify myprojects__text_card">
                     <span v-if="project.about">
