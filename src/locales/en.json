@@ -40,7 +40,7 @@
     "homepage-current-work-subdesc": "06/2023 - Current days",
 
     "homepage-tech": "Information technology",
-    "homepage-tech-desc": "IFSul Sapucaia, RS - Brasil",
+    "homepage-tech-desc": "IFSul Sapucaia, RS - Brazil",
     "homepage-tech-subdesc": "From 2019 to 2023",
 
     "homepage-software": "Software Engineering",
@@ -77,6 +77,19 @@
 
     "projects-cookie-name": "Cookie",
     "projects-cookie-desc": "Discover your daily dose of discouragement.",
+
+    /* PROFISSIONAL */
+
+    "profissional-job-name": "Web Developer",
+    "profissional-job-company": "Company: Trauma Zer0",
+    "profissional-job-location": "Location: Montenegro, RS, Brazil",
+    "profissional-job-model": "Work Model: 100% Remote",
+    "profissional-job-start": "Contract started on June 20, 2023",
+    "profissional-job-details": "Details",
+    "profissional-job-details-1": "I work on the development of web solutions, independently leading the development of a multisite platform in WordPress using PHP, HTML, CSS, and JavaScript/jQuery.",
+    "profissional-job-details-2": "This project involves evolving an existing rental system into a platform capable of supporting different business models, including product rentals, simple product sales, and operations that combine both formats.",
+    "profissional-job-details-3": "Throughout the development process, I have been responsible for implementing product registration and management workflows, inventory control, product variations, dimensions, orders, and reports. I also developed a custom administrative interface, independent of wp-admin, designed to make the platform more intuitive and accessible to users with limited technical knowledge.",
+    "profissional-job-details-4": "This experience has allowed me to strengthen my autonomy, problem-solving skills, and project organization, while deepening my knowledge of PHP, WordPress, WooCommerce, JavaScript, and interface development. I have also developed a broader understanding of business rules, system architecture, and user experience.",
 
     // ABOUT ME NOW
 

@@ -78,6 +78,18 @@
     "projects-cookie-name": "Cookie",
     "projects-cookie-desc": "Veja qual o seu desânimo do dia.",
 
+    /* PROFISSIONAL */
+    "profissional-job-name": "Desenvolvedor Web",
+    "profissional-job-company": "Empresa: Trauma zer0",
+    "profissional-job-location": "Local: Montenegro, RS, Brasil",
+    "profissional-job-model": "Modelo de trabalho: 100% remoto",
+    "profissional-job-start": "Contrato iniciado em 20 de junho de 2023",
+    "profissional-job-details": "Detalhes",
+    "profissional-job-details-1": "Atuo no desenvolvimento de soluções web, sendo responsável pelo desenvolvimento individual de uma plataforma multisite em WordPress, utilizando PHP, HTML, CSS e JavaScript/jQuery.",
+    "profissional-job-details-2": "Este projeto consiste na evolução de um sistema de aluguel para uma estrutura capaz de atender diferentes modelos de comércio, incluindo aluguel de produtos, venda de produtos simples e operações que combinam os dois formatos.",
+    "profissional-job-details-3": "Durante o desenvolvimento, fui responsável pela implementação dos fluxos de cadastro e gerenciamento de produtos, controle de estoque, variações, dimensões, pedidos e relatórios. Também desenvolvi uma interface administrativa própria, independente do wp-admin, que busca tornar a plataforma mais intuitiva e acessível para usuários sem familiaridade com tecnologia.",
+    "profissional-job-details-4": "Essa experiência me permitiu e me permite aprimorar minha autonomia, capacidade de resolução de problemas e organização de projetos, além de aprofundar meus conhecimentos em PHP, WordPress, WooCommerce, JavaScript e desenvolvimento de interfaces. Também desenvolvi uma compreensão mais ampla sobre regras de negócio, estruturação de sistemas e experiência do usuário.",
+
     // ABOUT ME NOW
     "aboutmenow-greet" : "Olá! Eu sou a Eliza Weber.",
     "aboutmenow-1" : "Moro em Portão, Rio Grande do Sul, Brasil, e sou desenvolvedora web. Busco oportunidades na área de programação que me permitam crescer profissionalmente, ampliar meus conhecimentos e desenvolver aplicações, softwares e sites capazes de impactar positivamente a vida das pessoas.",
