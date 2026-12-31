@@ -12,13 +12,13 @@
                     <TabComponent :title="$t('games-page')" icon="controller-classic" :tabselected="selectthree" />
                 </button>
                 <button @click="changetab(4)">
-                    <TabComponent :title="$t('final-page')" icon="star-four-points" :tabselected="selectfour" />
+                    <TabComponent :title="$t('about-me')" icon="head-heart" :tabselected="selectfour" />
                 </button>
                 <button @click="changetab(5)">
-                    <TabComponent :title="$t('projects')" icon="script-text" :tabselected="selectfive" />
+                    <TabComponent :title="$t('final-page')" icon="creation" :tabselected="selectfive" />
                 </button>
                 <button @click="changetab(6)">
-                    <TabComponent :title="$t('about-me')" icon="head-heart" :tabselected="selectsix" />
+                    <TabComponent :title="$t('projects')" icon="script-text" :tabselected="selectsix" />
                 </button>
                 <button @click="changetab(7)">
                     <TabComponent :title="$t('contact')" icon="phone" :tabselected="selectseven" />
@@ -66,9 +66,9 @@ export default {
             this.selectone = route === '/home'
             this.selecttwo = route === '/profissional'
             this.selectthree = route === '/games'
-            this.selectfour = route === '/finalpaper'
-            this.selectfive = route === '/myprojects'
-            this.selectsix = route === '/aboutme'
+            this.selectfour = route === '/aboutme'
+            this.selectfive = route === '/finalpaper'
+            this.selectsix = route === '/myprojects'
             this.selectseven = route === '/mycontacts'
             this.selecteight = route === '/useraccount'
         },
@@ -77,9 +77,9 @@ export default {
                 1: '/home',
                 2: '/profissional',
                 3: '/games',
-                4: '/finalpaper',
-                5: '/myprojects',
-                6: '/aboutme',
+                4: '/aboutme',
+                5: '/finalpaper',
+                6: '/myprojects',
                 7: '/mycontacts',
                 8: '/useraccount'
             }

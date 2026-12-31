@@ -1,15 +1,12 @@
 <template>
     <div class="home__card__alone_container">
-        <div class="d-flex align-center flex-column home__card__maxwidth">
-            <h1>
-                Olá! 
-            </h1>
-            <h3>
-                Eu me chamo Eliza Weber e este é o meu portifólio de programação.
-            </h3>
-            <h3>
-                Aqui você vai encontrar meus projetos, meus estudos, minhas experiências e uma forma de conhecer quem eu sou.
-            </h3>
+        <div class="home__card__fullbackground closer-to-top">
+            <div class="home__card__maxwidth">
+                <h3>
+                    <span class="color-purple-pink-degrade">{{ $t("homepage-the-greet")}}</span> {{ $t("homepage-the-greet-text")}}
+                </h3>
+                <v-card-subtitle class="pa-0 break-spaces">{{ $t("homepage-the-greet-desc")}}</v-card-subtitle>
+            </div>
         </div>
         <!-- Informations about school, graduation, work and game dev course -->
         <v-row class="homepage__informations__row">
@@ -63,99 +60,54 @@
             </v-col>
         </v-row>
         <!-- Informations about my projects -->
-        <h1>
-            Projetos favoritos
-        </h1>
-        <h3>
-            Conheça os meus projetos favoritos
-        </h3>
-        <div class="d-flex gap">
-            <button @:click="changetabNew('/finalpaper')" class="d-flex align-center gap">
-                <span class="pt-01">Conheça os destaques</span>
-                <span class="mdi mdi-arrow-right d-flex align-center"></span>
-            </button>
-            <button @:click="changetabNew('/projects')" class="d-flex align-center gap">
-                <span class="pt-01">Conheça os outros projetos</span>
-                <span class="mdi mdi-arrow-right d-flex align-center"></span>
-            </button>
+        <div class="home__card__fullbackground closer-to-bottom">
+            <h1 class="color-purple-pink-degrade">{{ $t("projects-favorites-title") }}</h1>
+            <h3>{{ $t("projects-favorites-desc") }}</h3>   
+            
+            <div class="home__card__maxwidth">
+                <InfiniteCarousel :items="projects">
+                    <template #default="{ item }">
+                        <v-card class="project-card">
+                            <v-img
+                                cover
+                                class="home__card__item__image"
+                                aspect-ratio="1.4"
+                                width="100%"
+                                :src="`img/cover/${item.image}`"
+                                :alt="`${item.title} home`"
+                            />
+                            <v-btn :href="`${item.url}`" target="_blank" class="project-card-float-button" icon="mdi-open-in-new"></v-btn>
+                            <v-card class="home__card__bottom__part">
+                                <v-card-title class="pb-0">{{ $t(item.title) }}</v-card-title>
+                                <v-card-subtitle class="pb-3 pt-0">{{ $t(item.desc) }}</v-card-subtitle>
+
+                                <div class="d-flex half-gap pt-0 pa-4 flex-wrap">
+                                    <div
+                                        v-for="(data, lang) in item.langs"
+                                        :key="lang"
+                                    >
+                                        <v-chip
+                                            :color="data.color"
+                                            :prepend-icon="data.icon"
+                                        >
+                                            <span class="pt-1">{{ lang }}</span>
+                                        </v-chip>
+                                    </div>
+                                </div>
+                            </v-card>
+                        </v-card>
+                    </template>
+                </InfiniteCarousel>
+            </div>
+            <div class="d-flex half-gap">
+                <v-btn @:click="changetabNew('/finalpaper')" prepend-icon="mdi-creation" append-icon="mdi-creation" rounded='true' class="color-purple-pink-degrade">
+                    <span class="pt-01">{{ $t("projects-favorites-know-highlights") }}</span>
+                </v-btn>
+                <v-btn @:click="changetabNew('/myprojects')" rounded='true' variant='text'>
+                    <span class="pt-01">{{ $t("projects-favorites-know-projects") }}</span>
+                </v-btn>
+            </div>
         </div>
-        <div class="home__card__maxwidth">
-            <InfiniteCarousel :items="projects">
-                <template #default="{ item }">
-                    <v-card>
-                        <v-img cover height="40vh" width="40vh" :src="`img/cover/${item.image}`" :alt="`${item.title} home`">
-                        </v-img>
-                    </v-card>
-                </template>
-            </InfiniteCarousel>
-        </div>
-
-        <v-card class="default-padding home__card__maxwidth">
-            <v-card-title>{{ $t('aboutme-professionalinfo') }}:</v-card-title>
-            <v-divider></v-divider>
-            <v-card-text class="card__text-justify">
-                <div class="d-flex justify-center flex-wrap gap mt-4 mb-4">
-                    <div class="aboutme__languages" style="background-color: #ffcb2b;">PHP</div>
-                    <div class="aboutme__languages" style="background-color: #f89820;">Java</div>
-                    <div class="aboutme__languages" style="background-color: #f7df1e;">JavaScript</div>
-                    <div class="aboutme__languages" style="background-color: #00758f;">MySQL</div>
-                    <div class="aboutme__languages" style="background-color: #f06529;">HTML</div>
-                    <div class="aboutme__languages" style="background-color: #2965f1;">CSS</div>
-
-                    <div class="aboutme__languages" style="background-color: #42b883;">Python</div>
-                    <div class="aboutme__languages" style="background-color: #61dbfb;">C#</div>
-                    <div class="aboutme__languages" style="background-color: #5a29e4;">Unity</div>
-
-
-                    <div class="aboutme__languages" style="background-color: #f5820d;">Vuejs</div>
-                    <div class="aboutme__languages" style="background-color: #ffcb2b;">React</div>
-                    <div class="aboutme__languages" style="background-color: #f89820;">Axios</div>
-                    <div class="aboutme__languages" style="background-color: #f7df1e;">Firebase</div>
-                </div>
-                <br>
-                <v-divider></v-divider>
-                <v-card-title>
-                    {{ $t('aboutme-certificates') }}:
-                </v-card-title>
-                <a href="https://drive.google.com/file/d/1U-UdwN4OVHCBWY-eG7LXNqtiy7mZeb0M/view?usp=sharing">
-                    {{ $t('aboutme-certificates-toefl') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1ocaiUS0PmlXyd3do89znFiER8KRc5sxE/view?usp=sharing">
-                    {{ $t('aboutme-certificates-obi') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1uoeDbmBN1OVw9R6G3C0JrUYffydaXs1z/view?usp=sharing">
-                    {{ $t('aboutme-certificates-math-art') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1D3SE9Tety0uTXJPNEXEtyKi6e3S_RdK8/view?usp=sharing">
-                    {{ $t('aboutme-certificates-vice') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1l3Mm7VW4AMH45mm3q6gQlA8hgK4hFz-_/view?usp=sharing">
-                    {{ $t('aboutme-certificates-intern') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1hAVhRaK_rhi0sN4wzYMLJ-ShOrGQRhyf/view?usp=sharing">
-                    {{ $t('aboutme-certificates-softblue') }}</a>
-                <br>
-                <a href="https://drive.google.com/file/d/1tQRcE_WR5g3de5Nba9-WxAaVV9O_hROW/view?usp=sharing">
-                    {{ $t('aboutme-certificates-fullstack-journey') }}</a>
-            </v-card-text>
-
-
-        </v-card>
-        <v-card class="default-padding home__card__maxwidth">
-            <v-card-title>
-                {{ $t('aboutme-personalinfo') }}:
-            </v-card-title>
-            <v-divider></v-divider>
-            <v-card-text class="card__text-justify">
-                {{ $t('aboutme-text-three') }}
-                <br>
-                <br>
-                {{ $t('aboutme-text-four') }}
-                <br>
-                <br>
-                {{ $t('aboutme-instagram') }} <a href="https://www.instagram.com/eliza.wbr/">Instagram</a>.
-            </v-card-text>
-        </v-card>
     </div>
 </template>
 
@@ -170,33 +122,16 @@ export default {
     data: () => ({
         age: 18,
         informations: [],
-        projects: [
-            {title: "Quest Board", image: "QuestBoard.png"},
-            {title: "SOS Helper", image: "SOSHelper.png"},
-            {title: "Gok ta mutado", image: "goktamutado.png"},
-            {title: "Sapinho Pescador", image: "FishingFrogPY.png"},
-            {title: "AffList", image: "afflist.png"},
-            {title: "FilmArea", image: "filmarea.png"},
-            {title: "Cookie", image: "cookie.png"}
-        ],
+        javascript: {color: "yellow-darken-2", icon: "mdi-language-javascript"},
+        php: {color: "purple", icon: "mdi-language-php"},
+        css: {color: "blue", icon: "mdi-language-css3"},
+        html: {color: "orange-darken-2", icon: "mdi-language-html5"},
+        react: {color: "cyan", icon: "mdi-react"},
+        vue: {color: "green", icon: "mdi-vuejs"},
+        python: {color: "blue-darken-4", icon: "mdi-language-python"},
+        projects: []
     }),
     mounted() {
-        const date = new Date();
-        const today = date.getDate();
-        const currentMonth = date.getMonth() + 1;
-        const currentYear = date.getFullYear();
-
-        if (currentMonth < 7) {
-            this.age = currentYear - 2004 - 1;
-            console.log(this.age)
-        } else if (currentMonth === 7 && today < 9) {
-            this.age = currentYear - 2004 - 1;
-            console.log(this.age)
-        } else {
-            this.age = currentYear - 2004;
-            console.log(this.age)
-        }
-
         /* Informations about school, graduation, work and game dev course */
         this.informations = [
             {
@@ -241,33 +176,43 @@ export default {
         ];
 
         /* Informations about my projects */
-        // this.projects = [
-        //     {
-        //         title: "final-page",
-        //         icon: "monitor-shimmer",
-        //         "total": 2,
-        //         "description": "",
-        //         "languages": {
-        //             JavaScript: 2,
-        //             Vue: 1, 
-        //             PHP: 1,
-        //         }
-        //     },
-        //     {
-        //         title: "projects",
-        //         icon: "monitor-dashboard",
-        //         "description": "",
-        //         "total": 12,
-        //         "languages": {
-        //             JavaScript: 6,
-        //             React: 4,
-        //             Vue: 1, 
-        //             PHP: 1,
-        //             Python: 1,
-        //             Java: 1
-        //         }
-        //     }
-        // ];
+        this.projects = [
+            {
+                title: "projects-questboard-name", desc: "projects-questboard-desc", 
+                image: "QuestBoard.png", url: "https://questboard.freehosting.dev", 
+                langs: {JavaScript: this.javascript, PHP: this.php, CSS: this.css}
+            },
+            {
+                title: "projects-soshelper-name", desc: "projects-soshelper-desc", 
+                image: "SOSHelper.png", url: "https://elizawbr.github.io/sos-helper/", 
+                langs: {Vue: this.vue}
+            },
+            {
+                title: "projects-gokismuted-name", desc: "projects-gokismuted-desc", 
+                image: "goktamutado.png", url: "https://elizawbr.github.io/goktamutado", 
+                langs: {JavaScript: this.javascript,  HTML: this.html, CSS: this.css}
+            },
+            {
+                title: "projects-fishingfrog-name", desc: "projects-fishingfrog-desc", 
+                image: "FishingFrogPY.png", url: "https://github.com/ElizaWbr/fishing-frog", 
+                langs: {Python: this.python}
+            },
+            {
+                title: "projects-afflist-name", desc: "projects-afflist-desc", 
+                image: "afflist.png", url: "https://afflist-react-firebase.netlify.app", 
+                langs: {React: this.react}
+            },
+            {
+                title: "projects-filmarea-name", desc: "projects-filmarea-desc", 
+                image: "filmarea.png", url: "https://filmarea-react-project.netlify.app", 
+                langs: {React: this.react}
+            },
+            {
+                title: "projects-cookie-name", desc: "projects-cookie-desc", 
+                image: "cookie.png", url: "https://elizawbr.github.io/cookie-da-sorte", 
+                langs: {React: this.react}
+            }
+        ];
 
         /*
         quantidade: 20

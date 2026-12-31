@@ -28,6 +28,10 @@
     "user-account": "Account",
 
     /* HOME PAGE */
+    "homepage-the-greet": "Hello!",
+    "homepage-the-greet-text": "Welcome to my programming portfolio.",
+    "homepage-the-greet-desc": "Here you'll find my projects, studies, experience, and a little bit about who I am.",
+
     "homepage-helpers-see-projects": "See projects",
     "homepage-helpers-see-more": "See more",
 
@@ -46,6 +50,33 @@
     "homepage-games": "Game Development",
     "homepage-games-desc": "EBAC",
     "homepage-games-subdesc": "Started in 2025",
+
+    /* PROJETOS */
+    "projects-favorites-title": "Favorite Projects",
+    "projects-favorites-desc": "Explore my favorite projects",
+    "projects-favorites-know-highlights": "Discover the highlights",
+    "projects-favorites-know-projects": "Explore other projects",
+
+    "projects-questboard-name": "Quest Board",
+    "projects-questboard-desc": "A platform for managing events.",
+
+    "projects-soshelper-name": "SOS Helper",
+    "projects-soshelper-desc": "An emergency assistance app.",
+
+    "projects-gokismuted-name": "Gok is muted",
+    "projects-gokismuted-desc": "A fun solution to an imaginary problem.",
+
+    "projects-fishingfrog-name": "Fishing Frog",
+    "projects-fishingfrog-desc": "A simple and cute little game.",
+
+    "projects-afflist-name": "AffList",
+    "projects-afflist-desc": "A to-do list for your AFFairs.",
+
+    "projects-filmarea-name": "FilmArea",
+    "projects-filmarea-desc": "A place to discover the latest movies.",
+
+    "projects-cookie-name": "Cookie",
+    "projects-cookie-desc": "Discover your daily dose of discouragement.",
 
     // ABOUT ME NOW
 

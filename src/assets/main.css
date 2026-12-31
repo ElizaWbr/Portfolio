@@ -65,7 +65,7 @@
 }
 
 .app__background__window {
-    height: calc(100% - 75px - .25rem);
+    height: calc(100% - 75px - 1rem);
     position: absolute;
     overflow-y: auto;
     width: 100%;
@@ -114,6 +114,22 @@
     gap: 1rem;
 }
 
+.half-gap{
+    gap: .5rem;
+}
+
 .pt-01{
     padding-top: 2px;
+}
+
+.color-purple-pink-mixed{
+    color: color-mix(in srgb, #640abd, #ff80b4);
+}
+
+.color-purple-pink-degrade{
+    background-image: linear-gradient(to right, #640abd, #ff80b4);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: black;
 }

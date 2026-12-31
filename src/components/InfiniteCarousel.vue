@@ -184,21 +184,40 @@ export default {
     flex: 1;
     overflow: hidden;
     min-width: 0;
+    container-type: inline-size;
+    padding: 16px 10px;
+    box-sizing: border-box;
 }
 
 .infinite-carousel__track {
     display: flex;
     width: max-content;
-    gap: 1rem;
+    gap: 16px;
     will-change: transform;
 }
 
 .infinite-carousel__item {
-    flex-shrink: 0;
+    /* Padrão: 2 cards */
+    flex: 0 0 calc((100cqi - 16px) / 2);
+    box-sizing: border-box;
 }
 
-.infinite-carousel__item .v-card img {
-    object-position: top;
+/* Telas pequenas: 1 card */
+@container (max-width: 600px) {
+    .infinite-carousel__item {
+        flex-basis: 100cqi;
+    }
+}
+
+/* Telas grandes: 4 cards */
+@container (min-width: 1000px) {
+    .infinite-carousel__item {
+        flex-basis: calc((100cqi - 48px) / 4);
+    }
+}
+
+.infinite-carousel__item > * {
+    width: 100%;
 }
 
 .carousel-arrow {

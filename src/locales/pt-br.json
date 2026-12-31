@@ -28,6 +28,10 @@
     "user-account": "Usuário",
 
     /* HOME PAGE */
+    "homepage-the-greet": "Olá!",
+    "homepage-the-greet-text": "Seja muito bem vindo ao meu portifólio de programação.",
+    "homepage-the-greet-desc": "Aqui você vai encontrar meus projetos, meus estudos, minhas experiências e uma forma de conhecer quem eu sou.",
+
     "homepage-helpers-see-projects": "Ver projetos",
     "homepage-helpers-see-more": "Ver mais",
 
@@ -46,6 +50,33 @@
     "homepage-games": "Curso de jogos",
     "homepage-games-desc": "EBAC",
     "homepage-games-subdesc": "Início em 2025",
+
+    /* PROJETOS */
+    "projects-favorites-title": "Projetos favoritos",
+    "projects-favorites-desc": "Conheça os meus projetos favoritos",
+    "projects-favorites-know-highlights": "Conheça os destaques",
+    "projects-favorites-know-projects": "Conheça outros projetos",
+
+    "projects-questboard-name": "Quest Board",
+    "projects-questboard-desc": "Plataforma para gerenciar eventos.",
+
+    "projects-soshelper-name": "SOS Helper",
+    "projects-soshelper-desc": "Aplicativo de auxílio em emergências.",
+
+    "projects-gokismuted-name": "Gok ta mutado",
+    "projects-gokismuted-desc": "Uma solução divertida para um problema inventado.",
+    
+    "projects-fishingfrog-name": "Sapinho Pescador",
+    "projects-fishingfrog-desc": "Joguinho simples e bonitinho.",
+
+    "projects-afflist-name": "AffList",
+    "projects-afflist-desc": "Uma lista com os seus AFFazeres.",
+
+    "projects-filmarea-name": "FilmArea",
+    "projects-filmarea-desc": "Uma área para ver os filmes recentes.",
+
+    "projects-cookie-name": "Cookie",
+    "projects-cookie-desc": "Veja qual o seu desânimo do dia.",
 
     // ABOUT ME NOW
     "aboutmenow-greet" : "Olá! Eu sou a Eliza Weber.",
